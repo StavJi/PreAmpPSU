@@ -37,7 +37,7 @@ dálkový ovladač. Signál `PSU_ON` sepne relé, to připojí transformátory a
 
 | Konektor | Napětí podle potisku | Skutečně | Provedení | Určení |
 |---|---|---|---|---|
-| `K3` | +5 V | podle M1 | trvale zapnuté | řídicí deska On-Off IV, `K2` |
+| `K3` | +5 V | 5 V, nejvýš 0,4 A podle M1 | trvale zapnuté | řídicí deska On-Off IV, `K2` |
 | `K12` | +8 V | 8 V | dvoustupňová stabilizace | přepínač vstupů, přes `K5` na On-Off IV |
 | `K13` | +8 V | 8 V | paralelně s `K12` | volný |
 | `K10`, `K11` | +8 V | 8 V | dvoustupňová stabilizace, samostatná zem | volné |
@@ -149,8 +149,9 @@ Zjištěno kontrolou schématu, desky a katalogových údajů, ne měřením.
    uzemněné nejsou. Kovovou skříň uzemni samostatným vodičem přímo od síťového přívodu.
 6. **T1 potřebuje dostatečné zesílení.** Budí se přes 4k7 z obvodu 40106, který dá jen malý proud. Podle odběru
    cívky relé vol BC337-40.
-7. **Chybí typ M1 a REL1.** Modul AC/DC musí mít výstup 5 V a vývody podle desky, relé cívku na 5 V
-   a dva přepínací kontakty. Doplň typy, které jsou skutečně osazené.
+7. **Typ M1 a REL1 chybí ve schématu.** Na postavené desce je jako M1 osazený Vigortronix VTX-214-002-105
+   (5 V, 0,4 A). Náhrada musí mít stejné vývody. Typ REL1 zatím není doplněný, musí mít cívku na 5 V DC
+   a dva přepínací kontakty.
 8. **Ochrana TVS2 na řídicí desce.** `K12` přivádí na její `K5` 8 V. Typ SMCJ5CA ze schématu On-Off IV se
    otevírá už od 6,4 V a trvale by se přetěžoval. Musí tam být SMCJ12CA, který je uvedený v atributech součástky.
 
@@ -180,7 +181,7 @@ Měření na síťové části dělej jen s izolovanými hroty a bez zátěže n
 | 8 | 1N4007 | DO-41 | D2–D9 |
 | 1 | 1N4148 | DO-35 | D1 |
 | 2 | LED 2,5 × 5 mm | – | D10, D11 |
-| 1 | modul AC/DC 230 V / 5 V | 28 × 23 mm | M1 |
+| 1 | modul AC/DC Vigortronix VTX-214-002-105, 5 V / 0,4 A | 28 × 23 mm | M1 |
 | 1 | relé 5 V, 2 přepínací kontakty | – | REL1 |
 | 1 | tlumivka Talema CAV-3.1-1.2 | – | L2 |
 | 8 | 1000u/35V | radiální | C3, C11, C19, C25, C31, C32, C34, C35 |
