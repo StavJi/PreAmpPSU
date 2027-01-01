@@ -4,7 +4,9 @@ Síťový zdroj pro audio předzesilovač, deska **ozreg III**. Z jedné desky n
 přepínač vstupů a zesilovací moduly Actidamp a HYPA 1. Sama zůstává v pohotovosti na 5 V
 a transformátory zapíná až na povel řídicí desky.
 
-![Horní strana desky](hardware/img/deska_horni.png)
+![Postavený zdroj ozreg III](hardware/img/foto_zdroj.jpg)
+
+*Postavený zdroj. Vlevo síťová část, vpravo stabilizátory na společném chladiči, nahoře výstupy.*
 
 > ⚠️ **Na desce je síťové napětí 230 V.** Je i na pojistkách, filtru a relé, a to i ve vypnutém
 > stavu. Zapojení patří do uzavřené skříně a má ho oživovat jen osoba s odpovídající kvalifikací.
@@ -116,6 +118,10 @@ Výstupní napětí LM317 a LM337 je 1,25 V × (1 + R / 220 Ω) plus asi 50 µA 
 | Síťová část | Usměrňovače a stabilizátory |
 |---|---|
 | [![Síťová část](hardware/img/schema_sitova_cast.png)](hardware/img/schema_sitova_cast.png) | [![Stabilizátory](hardware/img/schema_stabilizatory.png)](hardware/img/schema_stabilizatory.png) |
+
+Horní strana:
+
+![Horní strana desky](hardware/img/deska_horni.png)
 
 Spodní strana při pohledu zespodu:
 
